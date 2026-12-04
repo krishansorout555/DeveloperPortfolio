@@ -42,3 +42,4 @@ My future goals include:
 - [ ] Python projects
 - [ ] Data Structures and Algorithms
 - [ ] AI and Machine Learning projects
+# Developer Portfolio
