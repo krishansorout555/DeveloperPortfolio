@@ -1,0 +1,60 @@
+===== HOME DIRECTORY CONTENTS =====
+total 156
+drwxr-x--- 12 krishan krishan  4096 Dec  4 14:37 .
+drwxr-xr-x  4 root    root     4096 Oct  6 15:42 ..
+-rw-------  1 krishan krishan 73136 Dec  4 14:38 .bash_history
+-rw-r--r--  1 krishan krishan   220 Oct  6 15:42 .bash_logout
+-rw-r--r--  1 krishan krishan  3771 Oct  6 15:42 .bashrc
+drwx------  4 krishan krishan  4096 Nov  1 05:20 .cache
+drwxr-x--x  3 krishan krishan  4096 Nov  1 05:18 .config
+drwxr-xr-x  6 krishan krishan  4096 Dec  4 08:18 .git
+-rw-r--r--  1 krishan krishan   280 Nov 25 15:31 .gitconfig
+drwxr-xr-x  2 krishan krishan  4096 Oct 24 04:00 .landscape
+-rw-------  1 krishan krishan    20 Nov 25 15:30 .lesshst
+drwx------  3 krishan krishan  4096 Oct 24 16:54 .local
+-rw-rw-r--  1 krishan krishan     0 Dec  4 08:18 .motd_shown
+-rw-r--r--  1 krishan krishan   807 Oct  6 15:42 .profile
+-rw-r--r--  1 krishan krishan    68 Nov  5 06:37 CHANGELOG.md
+drwxr-xr-x  7 krishan krishan  4096 Oct 24 17:12 Downloads
+drwxr-xr-x  2 krishan krishan  4096 Dec  4 08:30 Wanderlust-Travel-Agency
+drwxr-xr-x  2 krishan krishan  4096 Oct 24 16:55 cse103_backups
+drwxr-xr-x  4 krishan krishan  4096 Nov  1 04:51 cse103_lab
+drwxr-xr-x  9 krishan krishan  4096 Dec  4 14:46 developer-portfolio
+-rw-r--r--  1 krishan krishan  5645 Nov 12 14:40 users.json
+===== RUNNING PROCESSES =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.2  24244 15444 ?        Ss   14:35   0:01 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  14:35   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   14:35   0:00 init-watcher
+root           8  0.0  0.0   3820  2296 hvc0     Sl+  14:35   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          51  0.0  0.3  58868 25064 ?        S<s  14:35   0:00 /usr/lib/systemd/systemd-journald
+systemd+      83  0.0  0.2  22432 14432 ?        Ss   14:35   0:00 /usr/lib/systemd/systemd-resolved
+root          88  0.0  0.1  34768 12024 ?        Ss   14:35   0:01 /usr/lib/systemd/systemd-udevd
+root         113  0.0  0.0   2888  2012 ?        Ss   14:35   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         114  0.0  0.0   4472  3172 ?        Ss   14:35   0:00 /usr/sbin/cron -f -P
+===== DISK USAGE =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.4G     0  3.4G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.4G  4.0K  3.4G   1% /mnt/wsl
+drivers         237G  215G   23G  91% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.7G  955G   1% /
+none            3.4G   40K  3.4G   1% /mnt/wslg
+none            3.4G     0  3.4G   0% /usr/lib/wsl/lib
+rootfs          3.4G  3.4M  3.4G   1% /init
+none            3.4G  512K  3.4G   1% /run
+none            3.4G     0  3.4G   0% /run/lock
+none            3.4G     0  3.4G   0% /run/shm
+none            3.4G  104K  3.4G   1% /mnt/wslg/versions.txt
+none            3.4G  104K  3.4G   1% /mnt/wslg/doc
+C:\             237G  215G   23G  91% /mnt/c
+D:\             239G  101M  239G   1% /mnt/d
+tmpfs           3.4G     0  3.4G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           685M   12K  685M   1% /run/user/1001
+===== MEMORY USAGE =====
+               total        used        free      shared  buff/cache   available
+Mem:           6.7Gi       537Mi       6.0Gi       4.1Mi       329Mi       6.2Gi
+Swap:          2.0Gi          0B       2.0Gi
