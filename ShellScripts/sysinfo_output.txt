@@ -1,0 +1,22 @@
+====================================
+SYSTEM INFORMATION REPORT
+Name: Krishan Sorout
+Roll No: 2601730336
+Date: Fri Dec  4 15:47:06 UTC 2026
+====================================
+
+CPU INFORMATION:
+CPU(s):                                  8
+Model name:                              AMD Ryzen 5 7520U with Radeon Graphics
+
+MEMORY INFORMATION:
+Total Memory: 6.7Gi
+Used Memory: 520Mi
+
+TOP 3 PROCESSES BY CPU USAGE:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.2  24276 15392 ?        Ss   15:38   0:01 /sbin/init
+root          94  0.1  0.1  34824 12096 ?        Ss   15:38   0:00 /usr/lib/systemd/systemd-udevd
+root         139  0.0  0.4  44112 29768 ?        Ss   15:38   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+
+Report generated successfully.
